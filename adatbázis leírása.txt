@@ -1,0 +1,15 @@
+adatbázis leírása:
+
+1.Bachman diagram:
+	
+	Autók			tulajdonosok
+
+	rendszám		*szemigszám* (kulcs) (1)
+	típus			tulaj neve
+	évjárat			szül. idő
+	szín			anyja neve
+	*szemigszám*(n)		lakcím
+	
+
+Autók (rendszám, típus, ..., *szemigszám*)
+tulajdonosok (*szemigszám*, tulaj neve)
